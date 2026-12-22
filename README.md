@@ -16,6 +16,13 @@ It also teaches the difference that trips most teams up:
 Everything is the **Python standard library**: the model, the drift statistics, the metrics and
 the registry are all short files you can read. Nothing to install, and a full run takes about a second.
 
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="docs/flow-dark-narrow.svg">
+  <source media="(max-width: 600px)" srcset="docs/flow-light-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/flow-dark.svg">
+  <img src="docs/flow-light.svg" width="100%" alt="A production model is monitored for data drift and accuracy. When accuracy drops, a challenger is trained. It must beat the current model at the gate to be promoted. Otherwise the champion stays.">
+</picture>
+
 ---
 
 ## Quick start
@@ -75,6 +82,15 @@ With retraining, AUC is back to **0.747 / 0.731** in weeks 9–10. Without it, i
 **0.608 / 0.591**, barely better than a coin flip at ranking who will leave.
 
 ## How to read the run
+
+Model AUC by production week, with and without automatic retraining (seed 7):
+
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="docs/results-dark-narrow.svg">
+  <source media="(max-width: 600px)" srcset="docs/results-light-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/results-dark.svg">
+  <img src="docs/results-light.svg" width="100%" alt="AUC holds near 0.8 until week 5, falls to 0.62 in week 6 and 0.57 in week 7. With retraining it recovers to 0.75 and 0.73. Without it, AUC stays at 0.61 and 0.59.">
+</picture>
 
 | Weeks | What happens in the world | What the monitor sees | What the pipeline does |
 |---|---|---|---|
