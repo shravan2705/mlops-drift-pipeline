@@ -27,6 +27,8 @@ the registry are all short files you can read. Nothing to install, and a full ru
 
 ## Quick start
 
+You need Python 3.9 or newer.
+
 ```bash
 git clone https://github.com/shravan2705/mlops-drift-pipeline
 cd mlops-drift-pipeline
